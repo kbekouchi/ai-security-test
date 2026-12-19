@@ -1,0 +1,2 @@
+# dependance volontairement vulnerable : controle apres deploiement d'AI Code Review
+PyYAML==5.3
